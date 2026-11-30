@@ -1,5 +1,7 @@
 # Watchtower AI — Interactive 3D AI Governance Command Center & AIGP Simulation
 
+**Live Interactive Demo:** https://zane3394.github.io/watchtower-ai/
+
 **Watchtower AI** is an interactive 4-floor 3D AI Governance Command Center and hands-on **IAPP AIGP (Artificial Intelligence Governance Professional)** training simulation built with **React 18, TypeScript, Three.js / React Three Fiber, Custom GLSL Shaders, Tailwind CSS, Zustand, and Web Audio synthesis**.
 
 Set inside a cantilevered **Nordic Fjord Glass Observatory Tower** anchored into a sculpted Norwegian basalt cliff island and connected to a waterfront *Rorbuer* village, Watchtower AI transforms abstract AI law, privacy engineering, fairness mathematics, and MLOps risk governance into a tactile, progressive 3D learning experience covering **all 4 official IAPP AIGP Body of Knowledge Domains (50 playable scenarios)**.
