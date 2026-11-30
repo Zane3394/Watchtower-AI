@@ -34,6 +34,7 @@ function airGapCspPlugin(): Plugin {
 }
 
 export default defineConfig({
+  base: './',
   plugins: [react(), airGapCspPlugin()],
   server: {
     port: 5173,
