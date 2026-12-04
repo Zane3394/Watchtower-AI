@@ -8,6 +8,27 @@ Set inside a cantilevered **Nordic Fjord Glass Observatory Tower** anchored into
 
 ---
 
+---
+
+## Visual Preview
+
+### 1. Arctic Night & Aurora Borealis — Floor 88 Chief AI Officer Briefing
+*Custom GLSL aurora sky, Nordic Fjord glass observatory tower, EU AI Act Risk Pyramid, Law Books, interactive companions, and executive mission briefings.*
+
+![Watchtower AI Arctic Aurora Observatory & CAIO Briefing](./docs/preview-arctic-aurora.png)
+
+### 2. Nordic Daylight Observatory — 4-Floor Panoramic Command Center
+*Walkable 3D executive governance floors (`Fl. 88–91`) connected via a kinematic panoramic glass elevator with live scenario hotspots and multi-role perspective switching.*
+
+![Watchtower AI Daylight 3D Observatory Command Center](./docs/preview-daylight-observatory.png)
+
+### 3. Tactile AI Governance Case Showdowns (NIST AI RMF & ISO 42001 Mapped)
+*Hands-on boardroom governance decisions mapped directly to official IAPP AIGP BoK domains, NIST AI RMF functions, and ISO/IEC 42001 clauses.*
+
+![Watchtower AI Boardroom Governance Case Showdown](./docs/preview-case-showdown.png)
+
+---
+
 ## Architecture & 4-Floor Progressive Observatory Experience
 
 Each floor corresponds directly to one of the four official IAPP AIGP domains, featuring its own distinct Scandinavian interior identity while remaining physically connected via a **kinematic panoramic glass elevator** (complete with rotating traction sheaves, tensioned hoist cables, and an Atwood-machine counterweight) and a **walkable 18-step spring-gravity staircase**:
